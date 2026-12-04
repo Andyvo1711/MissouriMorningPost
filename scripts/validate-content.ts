@@ -20,6 +20,9 @@ const REQUIRED_FIELDS = [
 const errors: string[] = [];
 
 function isValidImageUrl(url: string): boolean {
+  if (url.startsWith("/images/")) {
+    return fs.existsSync(path.join(process.cwd(), "public", url));
+  }
   return (
     /^https:\/\/images\.unsplash\.com\//.test(url) ||
     /^https:\/\/images\.pexels\.com\//.test(url)
@@ -96,7 +99,7 @@ for (const fileName of fileNames) {
 
   if (typeof data.coverImage !== "string" || !isValidImageUrl(data.coverImage)) {
     errors.push(
-      `${fileName}: "coverImage" must be a valid Unsplash or Pexels URL, got "${data.coverImage}".`,
+      `${fileName}: "coverImage" must be an existing /images/ file or a valid Unsplash or Pexels URL, got "${data.coverImage}".`,
     );
   } else {
     if (seenImages.has(data.coverImage)) {
