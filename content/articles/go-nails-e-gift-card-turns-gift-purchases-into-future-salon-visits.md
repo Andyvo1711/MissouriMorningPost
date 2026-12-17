@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-turns-gift-purchases-into-future-salon-visits"
 excerpt: "Each digital gift card sold can mean money today and a visit tomorrow, helping nail salons with cash flow, loyalty and new business."
 category: "finance-economy"
 date: "2026-11-23"
-coverImage: "/images/go-nails-e-gift-card-b2b.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 imageCredit: "Image: Go Nails"
 ---
