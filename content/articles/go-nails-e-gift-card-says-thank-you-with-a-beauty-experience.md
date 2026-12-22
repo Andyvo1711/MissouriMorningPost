@@ -17,6 +17,8 @@ Still, deciding what expresses it can be hard when they seem to need nothing.
 
 A Go Nails E-Gift Card, digital and made for nail salons, puts gratitude into a form they can enjoy.
 
+For anyone who likes to be prepared, June is not too soon to think about holiday surprises.
+
 ## Gratitude You Can Feel
 
 A pampering appointment lets someone feel looked after, a comfort that everyday life does not always offer.
