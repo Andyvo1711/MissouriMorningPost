@@ -3,7 +3,7 @@ title: "Go Nails E-Gift Card Says Thank You With a Beauty Experience"
 slug: "go-nails-e-gift-card-says-thank-you-with-a-beauty-experience"
 excerpt: "Say thank you with time for beauty and self-care, especially when ordinary presents miss the mark."
 category: "finance-economy"
-date: "2026-12-17"
+date: "2026-06-12"
 coverImage: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 imageCredit: "Image: Go Nails"
